@@ -11,4 +11,4 @@ Ce projet est un **fork** du projet original [RedoverPlayer/average_calculator](
 Via le Chrome Web Store : [Installer sur Chrome](https://chrome.google.com/webstore/detail/iut-average-mark-calculat/enmnabdohpdemklhdfahgmlnfacdgcgl)
 
 ## Firefox
-Un lien d'installation pour Firefox sera bientôt disponible.
+Via les Addons Mozilla : [Installer sur Firefox](https://addons.mozilla.org/fr/firefox/addon/average-mark-calculator/)
